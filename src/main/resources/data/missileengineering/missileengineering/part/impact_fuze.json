@@ -1,0 +1,8 @@
+{
+  "category": "detonator",
+  "mass_kg": 3,
+  "length_m": 0.1,
+  "diameter_m": 0.1,
+  "stats": { "arming_distance_m": 20, "reliability": 0.95 },
+  "provides": ["detonator"]
+}

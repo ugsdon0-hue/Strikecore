@@ -1,0 +1,8 @@
+{
+  "category": "warhead",
+  "mass_kg": 90,
+  "length_m": 0.8,
+  "diameter_m": 0.4,
+  "stats": { "explosive_power": 4, "blast_radius_m": 6 },
+  "requires": ["detonator"]
+}

@@ -1,0 +1,8 @@
+{
+  "category": "fin",
+  "mass_kg": 8,
+  "length_m": 0.5,
+  "diameter_m": 0,
+  "stats": { "control_authority": 0.4, "drag_coefficient": 0.02, "max_deflection_deg": 15 },
+  "provides": ["aerodynamic_control"]
+}

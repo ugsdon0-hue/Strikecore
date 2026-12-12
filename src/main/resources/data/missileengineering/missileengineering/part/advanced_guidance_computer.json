@@ -1,0 +1,8 @@
+{
+  "category": "guidance_computer",
+  "mass_kg": 18,
+  "length_m": 0.35,
+  "diameter_m": 0.3,
+  "stats": { "processing_power": 4, "target_slots": 4, "max_waypoints": 16, "retarget_time_s": 1.5 },
+  "provides": ["computer", "guidance_coordinate", "guidance_entity_tracking", "guidance_manual", "autonomous_flight", "target_switching"]
+}

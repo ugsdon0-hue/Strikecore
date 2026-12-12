@@ -1,0 +1,8 @@
+{
+  "category": "guidance_computer",
+  "mass_kg": 12,
+  "length_m": 0.3,
+  "diameter_m": 0.25,
+  "stats": { "processing_power": 1, "target_slots": 1, "max_waypoints": 2 },
+  "provides": ["computer", "guidance_coordinate"]
+}

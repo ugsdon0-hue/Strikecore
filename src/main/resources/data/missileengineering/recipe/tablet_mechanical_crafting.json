@@ -1,0 +1,20 @@
+{
+  "neoforge:conditions": [
+    { "type": "neoforge:mod_loaded", "modid": "create" }
+  ],
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "key": {
+    "S": { "item": "create:iron_sheet" },
+    "G": { "item": "minecraft:glass_pane" },
+    "P": { "item": "create:precision_mechanism" },
+    "E": { "item": "create:electron_tube" }
+  },
+  "pattern": [
+    "SSS",
+    "SGS",
+    "SGS",
+    "EPE"
+  ],
+  "result": { "count": 1, "id": "missileengineering:tablet" }
+}

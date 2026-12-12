@@ -1,0 +1,8 @@
+{
+  "category": "engine",
+  "mass_kg": 45,
+  "length_m": 1.2,
+  "diameter_m": 0.4,
+  "stats": { "thrust_kn": 18, "specific_impulse_s": 230, "fuel_consumption_kg_s": 8, "max_temperature_k": 2800 },
+  "requires": ["fuel_solid"]
+}

@@ -1,0 +1,9 @@
+{
+  "category": "sensor",
+  "mass_kg": 6,
+  "length_m": 0.2,
+  "diameter_m": 0.2,
+  "stats": { "range_m": 900, "accuracy": 0.8, "field_of_view_deg": 40 },
+  "provides": ["sensor_infrared", "passive_sensor"],
+  "requires": ["computer"]
+}

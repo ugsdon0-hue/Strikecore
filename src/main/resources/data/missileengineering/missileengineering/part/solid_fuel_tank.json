@@ -1,0 +1,8 @@
+{
+  "category": "fuel_tank",
+  "mass_kg": 80,
+  "length_m": 1.5,
+  "diameter_m": 0.4,
+  "stats": { "fuel_capacity_kg": 220, "fuel_energy_mj_per_kg": 3 },
+  "provides": ["fuel_solid"]
+}
